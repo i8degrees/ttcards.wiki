@@ -1,1 +1,1 @@
-Welcome to the ttcards wiki!
+Welcome to the TTcards wiki!
