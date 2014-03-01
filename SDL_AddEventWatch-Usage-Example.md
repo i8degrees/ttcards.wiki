@@ -1,6 +1,8 @@
 ```cpp
-// TTcards.git/src/Playstate.cpp
+// TTcards/src/PlayState.hpp
+int mouse_filter( void* data, SDL_Event* ev );
 
+// TTcards.git/src/Playstate.cpp
 int mouse_filter( void* data, SDL_Event* ev )
 {
   nom::Point2i* m_data = static_cast<nom::Point2i*>(data);
