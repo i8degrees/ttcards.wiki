@@ -1,5 +1,8 @@
-// TTcards.git/src/Playstate.cpp
+```cpp
+// TTcards/src/PlayState.hpp
+int mouse_filter( void* data, SDL_Event* ev );
 
+// TTcards.git/src/Playstate.cpp
 int mouse_filter( void* data, SDL_Event* ev )
 {
   nom::Point2i* m_data = static_cast<nom::Point2i*>(data);
@@ -30,3 +33,4 @@ void PlayState::on_mouse_left_button_down( const nom::Event& ev )
   NOM_DUMP(m_data->x);
   NOM_DUMP(m_data->y);
 }
+```
